@@ -1,0 +1,16 @@
+C:/projects/drone-3d-sim/build/CMakeFiles/glad.dir
+C:/projects/drone-3d-sim/build/CMakeFiles/Drone3D.dir
+C:/projects/drone-3d-sim/build/CMakeFiles/INSTALL.dir
+C:/projects/drone-3d-sim/build/CMakeFiles/ALL_BUILD.dir
+C:/projects/drone-3d-sim/build/CMakeFiles/ZERO_CHECK.dir
+C:/projects/drone-3d-sim/build/glfw/CMakeFiles/uninstall.dir
+C:/projects/drone-3d-sim/build/glfw/CMakeFiles/INSTALL.dir
+C:/projects/drone-3d-sim/build/glfw/CMakeFiles/ALL_BUILD.dir
+C:/projects/drone-3d-sim/build/glfw/src/CMakeFiles/glfw.dir
+C:/projects/drone-3d-sim/build/glfw/src/CMakeFiles/update_mappings.dir
+C:/projects/drone-3d-sim/build/glfw/src/CMakeFiles/INSTALL.dir
+C:/projects/drone-3d-sim/build/glfw/docs/CMakeFiles/INSTALL.dir
+C:/projects/drone-3d-sim/build/glm/CMakeFiles/INSTALL.dir
+C:/projects/drone-3d-sim/build/glm/CMakeFiles/ALL_BUILD.dir
+C:/projects/drone-3d-sim/build/glm/glm/CMakeFiles/glm.dir
+C:/projects/drone-3d-sim/build/glm/glm/CMakeFiles/INSTALL.dir

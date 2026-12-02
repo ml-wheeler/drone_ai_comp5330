@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\projects\drone-3d-sim\build\CMakeFiles\d9d9c31046e8a91cd846f0264f0a12f0\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CCC71C74-6C38-31EB-9013-59F38E8D7692}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
