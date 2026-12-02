@@ -1,3 +1,9 @@
+#!/bin/sh
+set -e
+
+echo "Configuring project"
 cmake -S . -B build
+echo "Building project"
 cmake --build build
-./build/Debug/Drone3D.exe
+echo "Running project"
+cmake --build build --target run

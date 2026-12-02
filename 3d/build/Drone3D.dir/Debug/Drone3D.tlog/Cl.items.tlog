@@ -1,7 +1,0 @@
-C:\projects\drone-3d-sim\main.cpp;C:\projects\drone-3d-sim\build\Drone3D.dir\Debug\main.obj
-C:\projects\drone-3d-sim\imgui\imgui.cpp;C:\projects\drone-3d-sim\build\Drone3D.dir\Debug\imgui.obj
-C:\projects\drone-3d-sim\imgui\imgui_draw.cpp;C:\projects\drone-3d-sim\build\Drone3D.dir\Debug\imgui_draw.obj
-C:\projects\drone-3d-sim\imgui\imgui_tables.cpp;C:\projects\drone-3d-sim\build\Drone3D.dir\Debug\imgui_tables.obj
-C:\projects\drone-3d-sim\imgui\imgui_widgets.cpp;C:\projects\drone-3d-sim\build\Drone3D.dir\Debug\imgui_widgets.obj
-C:\projects\drone-3d-sim\imgui\backends\imgui_impl_glfw.cpp;C:\projects\drone-3d-sim\build\Drone3D.dir\Debug\imgui_impl_glfw.obj
-C:\projects\drone-3d-sim\imgui\backends\imgui_impl_opengl3.cpp;C:\projects\drone-3d-sim\build\Drone3D.dir\Debug\imgui_impl_opengl3.obj

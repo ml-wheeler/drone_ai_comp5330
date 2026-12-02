@@ -9,6 +9,8 @@ add_subdirectory(glm)
 add_library(glad STATIC glad/src/glad.c)
 target_include_directories(glad PUBLIC glad/include)
 
+find_package(OpenGL REQUIRED)
+
 add_executable(Drone3D
     main.cpp
     imgui/imgui.cpp
@@ -21,4 +23,11 @@ add_executable(Drone3D
 
 target_include_directories(Drone3D PRIVATE imgui)
 
-target_link_libraries(Drone3D PRIVATE glad glfw glm opengl32)
+target_link_libraries(Drone3D PRIVATE glad glfw glm OpenGL::GL)
+
+add_custom_target(run 
+    COMMAND $<TARGET_FILE:Drone3D>
+    DEPENDS Drone3D
+    WORKING_DIRECTORY "${CMAKE_SOURCE_DIR}"
+    USES_TERMINAL
+    )
